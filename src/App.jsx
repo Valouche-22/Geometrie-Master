@@ -58,10 +58,16 @@ import {
 // ============================================================================
 // GéoMaître — données : rappels triangles / quadrilatères et angles
 // ============================================================================
+// GéoMaître — données : rappels triangles / quadrilatères et angles
+// ============================================================================
+// GéoMaître — données : rappels triangles / quadrilatères et angles
+// ============================================================================
 
 const NATURES_SHEETS = [
   {
     "id": "bases",
+    "image": "paralleles-perpendiculaires.svg",
+    "imageAlt": "Deux droites perpendiculaires à une même droite",
     "name": "Droites, segments et notations",
     "shortName": "Bases",
     "category": "variable",
@@ -108,6 +114,8 @@ const NATURES_SHEETS = [
   },
   {
     "id": "constructions",
+    "image": "bissectrice.svg",
+    "imageAlt": "Bissectrice d'un angle de sommet O",
     "name": "Médiatrice et bissectrice",
     "shortName": "Constructions",
     "category": "variable",
@@ -148,6 +156,8 @@ const NATURES_SHEETS = [
   },
   {
     "id": "droites_remarquables",
+    "image": "cercle-circonscrit.svg",
+    "imageAlt": "Cercle circonscrit à un triangle, centre O",
     "name": "Droites remarquables et centres",
     "shortName": "Droites remarquables",
     "category": "invariable",
@@ -188,6 +198,8 @@ const NATURES_SHEETS = [
   },
   {
     "id": "triangles_particuliers",
+    "image": "cercle-inscrit.svg",
+    "imageAlt": "Cercle inscrit dans un triangle, centre I",
     "name": "Triangles isocèle et équilatéral",
     "shortName": "Isocèle, équilatéral",
     "category": "invariable",
@@ -228,6 +240,8 @@ const NATURES_SHEETS = [
   },
   {
     "id": "triangle_rectangle",
+    "image": "triangle-rectangle.svg",
+    "imageAlt": "Triangle rectangle et milieu de l'hypoténuse",
     "name": "Triangle rectangle",
     "shortName": "Rectangle",
     "category": "variable",
@@ -268,6 +282,8 @@ const NATURES_SHEETS = [
   },
   {
     "id": "somme_inegalite",
+    "image": "somme-angles.svg",
+    "imageAlt": "Les trois angles d'un triangle",
     "name": "Somme des angles et inégalité triangulaire",
     "shortName": "Angles, inégalité",
     "category": "invariable",
@@ -361,6 +377,10 @@ const STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 1",
         "title": "Notations, médiatrice et bissectrice",
+        "image2": "notations.svg",
+        "imageAlt2": "Droite, segment et demi-droite passant par A et B",
+        "image": "mediatrice.svg",
+        "imageAlt": "Médiatrice du segment AB",
         "body": "• NOTATIONS : (AB) la droite, infinie ; [AB] le segment, limité par A et B ; [AB) la demi-droite d'extrémité A ; AB la distance, une mesure.\n• PERPENDICULAIRES : elles se coupent en formant un angle droit (90°). PARALLÈLES : aucun point commun, ou confondues ; la distance entre elles est constante.\n• Deux droites perpendiculaires à une même droite sont parallèles entre elles. Si deux droites sont parallèles, toute perpendiculaire à l'une est perpendiculaire à l'autre.\n• MÉDIATRICE de [AB] : droite par le milieu de [AB] et perpendiculaire à [AB]. Tout point de la médiatrice est à égale distance de A et de B.\n• BISSECTRICE d'un angle : droite par le sommet qui partage l'angle en deux angles égaux.\n• Médiatrice et bissectrice se construisent à la règle et au compas.",
         "tip": "Médiatrice = milieu + perpendiculaire. Bissectrice = sommet + deux angles égaux."
       },
@@ -480,6 +500,10 @@ const STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 2",
         "title": "Les quatre droites remarquables du triangle",
+        "image2": "hauteurs-orthocentre.svg",
+        "imageAlt2": "Hauteurs d'un triangle et orthocentre H",
+        "image": "medianes-gravite.svg",
+        "imageAlt": "Médianes d'un triangle et centre de gravité G",
         "body": "• MÉDIANE : du sommet au milieu du côté opposé. Les trois médianes se coupent au CENTRE DE GRAVITÉ, situé sur chaque médiane aux 2/3 depuis le sommet.\n• HAUTEUR : du sommet, perpendiculaire au côté opposé. Les trois hauteurs se coupent à l'ORTHOCENTRE. Deux hauteurs suffisent pour le trouver ; la droite du troisième sommet à l'orthocentre est la troisième hauteur.\n• MÉDIATRICES des trois côtés : elles se coupent au CENTRE DU CERCLE CIRCONSCRIT, à égale distance des trois sommets.\n• BISSECTRICES des trois angles : elles se coupent au CENTRE DU CERCLE INSCRIT.",
         "tip": "Médianes → gravité. Hauteurs → orthocentre. Médiatrices → circonscrit. Bissectrices → inscrit."
       },
@@ -553,6 +577,8 @@ const STEPS_DATA = [
         "type": "qcm",
         "natureId": "droites_remarquables",
         "prompt": "La médiane [AA'] d'un triangle mesure 9 cm. Le centre de gravité G est sur [AA']. Combien vaut AG ?",
+        "image": "medianes-gravite.svg",
+        "imageAlt": "Médianes d'un triangle et centre de gravité G",
         "options": [
           "3 cm",
           "4,5 cm",
@@ -620,6 +646,10 @@ const STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 3",
         "title": "Isocèle et équilatéral",
+        "image2": "triangle-equilateral.svg",
+        "imageAlt2": "Triangle équilatéral ABC",
+        "image": "triangle-isocele.svg",
+        "imageAlt": "Triangle ABC isocèle en A",
         "body": "• ISOCÈLE EN A : AB = AC, sommet principal A, base [BC]. Les angles à la base sont égaux : B̂ = Ĉ, et réciproquement.\n• Dans un triangle isocèle en A, la hauteur issue de A, la médiane issue de A, la bissectrice de Â et la médiatrice de [BC] sont CONFONDUES : c'est l'axe de symétrie. Réciproquement, si deux de ces droites sont confondues, le triangle est isocèle en A.\n• ÉQUILATÉRAL : trois côtés de même longueur, trois angles de 60°. Toutes les droites remarquables sont confondues, et les quatre centres aussi. Réciproquement, deux centres confondus suffisent pour conclure équilatéral.",
         "tip": "Isocèle en A : B̂ = Ĉ. Équilatéral : 60° partout."
       },
@@ -627,6 +657,8 @@ const STEPS_DATA = [
         "type": "qcm",
         "natureId": "triangles_particuliers",
         "prompt": "Le triangle ABC est isocèle en A, avec B̂ = 50°. Combien vaut Ĉ ?",
+        "image": "triangle-isocele.svg",
+        "imageAlt": "Triangle ABC isocèle en A",
         "options": [
           "40°",
           "50°",
@@ -642,6 +674,8 @@ const STEPS_DATA = [
         "type": "qcm",
         "natureId": "triangles_particuliers",
         "prompt": "Le triangle ABC est isocèle en A, avec Â = 40°. Combien vaut B̂ ?",
+        "image": "triangle-isocele.svg",
+        "imageAlt": "Triangle ABC isocèle en A",
         "options": [
           "40°",
           "70°",
@@ -657,6 +691,8 @@ const STEPS_DATA = [
         "type": "clickword",
         "natureId": "triangles_particuliers",
         "prompt": "Clique sur la mesure de chaque angle d'un triangle équilatéral :",
+        "image": "triangle-equilateral.svg",
+        "imageAlt": "Triangle équilatéral ABC",
         "tokens": [
           "45°",
           "60°",
@@ -739,6 +775,10 @@ const STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 4",
         "title": "Rectangle, 180° et inégalité triangulaire",
+        "image2": "somme-angles.svg",
+        "imageAlt2": "Les trois angles d'un triangle",
+        "image": "triangle-rectangle.svg",
+        "imageAlt": "Triangle rectangle et milieu de l'hypoténuse",
         "body": "• RECTANGLE EN A : Â = 90°, l'HYPOTÉNUSE est le côté opposé à A, donc [BC]. Le triangle est rectangle si et seulement si le centre du cercle circonscrit est le milieu de l'hypoténuse.\n• Pythagore : BC² = AB² + AC².\n• SOMME DES ANGLES : toujours 180° dans un triangle. Angle manquant = 180° moins les deux autres.\n• INÉGALITÉ TRIANGULAIRE : AC ≤ AB + BC. Un triangle est constructible seulement si chaque côté est strictement inférieur à la somme des deux autres. Égalité : les points sont alignés, pas de vrai triangle.",
         "tip": "Rectangle en A : hypoténuse [BC]. Somme : 180°. Constructible : chaque côté < somme des deux autres."
       },
@@ -746,6 +786,8 @@ const STEPS_DATA = [
         "type": "qcm",
         "natureId": "somme_inegalite",
         "prompt": "Dans un triangle, deux angles mesurent 58° et 39°. Le troisième mesure...",
+        "image": "somme-angles.svg",
+        "imageAlt": "Les trois angles d'un triangle",
         "options": [
           "83°",
           "97°",
@@ -986,6 +1028,8 @@ const EXAM_BANK_L2 = [
   {
     "natureId": "droites_remarquables",
     "sentence": "La médiane [AA'] mesure 12 cm, G est le centre de gravité.",
+    "image": "medianes-gravite.svg",
+    "imageAlt": "Médianes d'un triangle et centre de gravité G",
     "target": "médiane",
     "prompt": "Combien vaut AG ?",
     "options": [
@@ -1020,6 +1064,8 @@ const EXAM_BANK_L2 = [
   {
     "natureId": "triangles_particuliers",
     "sentence": "Le triangle ABC est isocèle en A, B̂ = 65°.",
+    "image": "triangle-isocele.svg",
+    "imageAlt": "Triangle ABC isocèle en A",
     "target": "isocèle",
     "prompt": "Combien vaut Ĉ ?",
     "options": [
@@ -1037,6 +1083,8 @@ const EXAM_BANK_L2 = [
   {
     "natureId": "triangles_particuliers",
     "sentence": "Le triangle ABC est isocèle en A, Â = 50°.",
+    "image": "triangle-isocele.svg",
+    "imageAlt": "Triangle ABC isocèle en A",
     "target": "isocèle",
     "prompt": "Combien vaut B̂ ?",
     "options": [
@@ -1122,6 +1170,8 @@ const EXAM_BANK_L2 = [
   {
     "natureId": "somme_inegalite",
     "sentence": "Un triangle d'angles 90°, 35° et un angle inconnu.",
+    "image": "somme-angles.svg",
+    "imageAlt": "Les trois angles d'un triangle",
     "target": "90°",
     "prompt": "L'angle inconnu mesure...",
     "options": [
@@ -1380,6 +1430,8 @@ const EXAM_BANK_L2_S2 = [
   {
     "natureId": "droites_remarquables",
     "sentence": "La médiane [AA'] mesure 9 cm, G centre de gravité sur [AA'].",
+    "image": "medianes-gravite.svg",
+    "imageAlt": "Médianes d'un triangle et centre de gravité G",
     "target": "médiane",
     "prompt": "Combien vaut GA' ?",
     "options": [
@@ -1431,6 +1483,8 @@ const EXAM_BANK_L2_S2 = [
   {
     "natureId": "triangle_rectangle",
     "sentence": "Triangle ABC rectangle en A, B̂ = 35°.",
+    "image": "somme-angles.svg",
+    "imageAlt": "Les trois angles d'un triangle",
     "target": "rectangle",
     "prompt": "Combien vaut Ĉ ?",
     "options": [
@@ -1501,6 +1555,8 @@ const EXAM_BANK_L2_S2 = [
 const PHRASES_SHEETS = [
   {
     "id": "polygones",
+    "image": "polygone-diagonales.svg",
+    "imageAlt": "Pentagone ABCDE et ses diagonales",
     "name": "Polygones",
     "shortName": "Polygones",
     "category": "type",
@@ -1547,6 +1603,8 @@ const PHRASES_SHEETS = [
   },
   {
     "id": "parallelogramme",
+    "image": "parallelogramme.svg",
+    "imageAlt": "Parallélogramme ABCD et ses diagonales",
     "name": "Le parallélogramme",
     "shortName": "Parallélogramme",
     "category": "type",
@@ -1587,6 +1645,8 @@ const PHRASES_SHEETS = [
   },
   {
     "id": "losange",
+    "image": "losange.svg",
+    "imageAlt": "Losange ABCD et ses diagonales",
     "name": "Le losange",
     "shortName": "Losange",
     "category": "type",
@@ -1627,6 +1687,8 @@ const PHRASES_SHEETS = [
   },
   {
     "id": "rectangle_carre",
+    "image": "carre.svg",
+    "imageAlt": "Carré ABCD et ses diagonales",
     "name": "Rectangle, carré et trapèze",
     "shortName": "Rectangle, carré",
     "category": "forme",
@@ -1713,6 +1775,8 @@ const PHRASES_SHEETS = [
   },
   {
     "id": "angles_cercle",
+    "image": "angle-centre-inscrit.svg",
+    "imageAlt": "Angle au centre et angle inscrit sur un même arc",
     "name": "Angles au centre, inscrits et tangente",
     "shortName": "Angles et cercle",
     "category": "forme",
@@ -1806,6 +1870,8 @@ const PHRASES_STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 1",
         "title": "Les polygones",
+        "image": "polygone-diagonales.svg",
+        "imageAlt": "Pentagone ABCDE et ses diagonales",
         "body": "• POLYGONE : surface délimitée par une ligne brisée fermée. Les segments sont les CÔTÉS, leurs extrémités communes les SOMMETS. Autant de côtés que d'angles.\n• DIAGONALE : segment reliant deux sommets NON consécutifs.\n• SOMME DES ANGLES : (n − 2) × 180° pour n côtés. Triangle : 180°. Quadrilatère : 360°. Pentagone : 540°.\n• RÉGULIER : convexe, inscriptible dans un cercle, tous les côtés de même longueur. Exemples : carré, hexagone régulier, triangle équilatéral.\n• CONVEXE : le polygone est d'un même côté de toutes les droites supports de ses côtés. Sinon, il est CONCAVE.\n• Noms : 5 pentagone, 6 hexagone, 7 heptagone, 8 octogone, 9 nonagone, 10 décagone, 12 dodécagone.",
         "tip": "Somme des angles : (n − 2) × 180°. Quadrilatère : 360°."
       },
@@ -1859,6 +1925,8 @@ const PHRASES_STEPS_DATA = [
         "type": "qcm",
         "natureId": "polygones",
         "prompt": "La somme des angles d'un pentagone vaut...",
+        "image": "polygone-diagonales.svg",
+        "imageAlt": "Pentagone ABCDE et ses diagonales",
         "options": [
           "360°",
           "540°",
@@ -1919,6 +1987,8 @@ const PHRASES_STEPS_DATA = [
   {
     "id": 2,
     "title": "Le parallélogramme",
+    "image": "parallelogramme.svg",
+    "imageAlt": "Parallélogramme ABCD et ses diagonales",
     "subtitle": "Côtés parallèles deux à deux, diagonales de même milieu",
     "cards": [
       {
@@ -1963,6 +2033,8 @@ const PHRASES_STEPS_DATA = [
         "natureId": "parallelogramme",
         "sentence": "Le parallélogramme ABCD, diagonales [AC] et [BD] de milieu O.",
         "prompt": "Chaque affirmation est-elle vraie pour tout parallélogramme ?",
+        "image": "parallelogramme.svg",
+        "imageAlt": "Parallélogramme ABCD et ses diagonales",
         "axes": [
           {
             "label": "AB = CD",
@@ -2006,6 +2078,8 @@ const PHRASES_STEPS_DATA = [
         "type": "qcm",
         "natureId": "parallelogramme",
         "prompt": "ABCD est un parallélogramme, Â = 110°. Combien vaut B̂ ?",
+        "image": "parallelogramme.svg",
+        "imageAlt": "Parallélogramme ABCD et ses diagonales",
         "options": [
           "110°",
           "70°",
@@ -2038,6 +2112,8 @@ const PHRASES_STEPS_DATA = [
         "type": "qcm",
         "natureId": "parallelogramme",
         "prompt": "ABCD est un parallélogramme, AB = 7 cm et BC = 4 cm. Combien vaut CD ?",
+        "image": "parallelogramme.svg",
+        "imageAlt": "Parallélogramme ABCD et ses diagonales",
         "options": [
           "4 cm",
           "7 cm",
@@ -2066,6 +2142,8 @@ const PHRASES_STEPS_DATA = [
   {
     "id": 3,
     "title": "Le losange",
+    "image": "losange.svg",
+    "imageAlt": "Losange ABCD et ses diagonales",
     "subtitle": "Quatre côtés égaux, diagonales perpendiculaires de même milieu",
     "cards": [
       {
@@ -2153,6 +2231,8 @@ const PHRASES_STEPS_DATA = [
         "type": "qcm",
         "natureId": "losange",
         "prompt": "ABCD est un losange, l'angle BAC mesure 35°. Combien vaut l'angle ACB ?",
+        "image": "losange.svg",
+        "imageAlt": "Losange ABCD et ses diagonales",
         "options": [
           "35°",
           "55°",
@@ -2168,6 +2248,8 @@ const PHRASES_STEPS_DATA = [
         "type": "qcm",
         "natureId": "losange",
         "prompt": "ABCD est un losange, l'angle ABC mesure 110°. Combien vaut l'angle BAD ?",
+        "image": "losange.svg",
+        "imageAlt": "Losange ABCD et ses diagonales",
         "options": [
           "110°",
           "70°",
@@ -2219,6 +2301,10 @@ const PHRASES_STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 4",
         "title": "Rectangle, carré, trapèze",
+        "image2": "trapeze.svg",
+        "imageAlt2": "Trapèze ABCD",
+        "image": "rectangle.svg",
+        "imageAlt": "Rectangle ABCD et ses diagonales",
         "body": "• RECTANGLE : parallélogramme ayant un angle droit ; il a quatre angles droits. Diagonales de même milieu ET de même longueur. Un rectangle est un parallélogramme particulier.\n• RECONNAÎTRE : un PARALLÉLOGRAMME à diagonales égales est un rectangle. Mais des diagonales égales seules ne suffisent pas : le TRAPÈZE ISOCÈLE a des diagonales égales sans être un rectangle.\n• CARRÉ : à la fois rectangle et losange. Diagonales de même milieu, perpendiculaires et de même longueur. Un rectangle à deux côtés consécutifs égaux est un carré.\n• TRAPÈZE : quadrilatère convexe ayant deux côtés parallèles, la grande base et la petite base. Aucune propriété générale des diagonales.",
         "tip": "Rectangle : diagonales égales. Carré : rectangle + losange. Trapèze : deux côtés //."
       },
@@ -2353,6 +2439,8 @@ const PHRASES_STEPS_DATA = [
   {
     "id": 5,
     "title": "Reconnaître et démontrer",
+    "image": "carre.svg",
+    "imageAlt": "Carré ABCD et ses diagonales",
     "subtitle": "Propriétés caractéristiques, contre-exemples, programmes de construction",
     "cards": [
       {
@@ -2507,6 +2595,10 @@ const PHRASES_STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 6",
         "title": "Angles et cercle",
+        "image2": "tangente.svg",
+        "imageAlt2": "Tangente à un cercle en A",
+        "image": "angle-centre-inscrit.svg",
+        "imageAlt": "Angle au centre et angle inscrit sur un même arc",
         "body": "• ANGLE : mesure de l'écartement, de l'ouverture du secteur, en degrés. Saillant : moins de 180°. Rentrant : plus de 180°.\n• ANGLE AU CENTRE : sommet au centre O du cercle. Ses côtés coupent le cercle en deux points, qui déterminent un petit arc et un grand arc.\n• ANGLE INSCRIT : sommet SUR le cercle, côtés coupant le cercle en deux points. L'arc intercepté est à l'intérieur de l'angle.\n• THÉORÈME : un angle au centre mesure le DOUBLE d'un angle inscrit interceptant le même arc. Tous les angles inscrits interceptant le même arc ont la même mesure.\n• TANGENTE : perpendiculaire au rayon au point de contact.",
         "tip": "Centre = double de l'inscrit. Tangente ⊥ rayon."
       },
@@ -2514,6 +2606,8 @@ const PHRASES_STEPS_DATA = [
         "type": "qcm",
         "natureId": "angles_cercle",
         "prompt": "Un angle inscrit intercepte un arc, l'angle au centre sur le même arc mesure 80°. L'angle inscrit mesure...",
+        "image": "angle-centre-inscrit.svg",
+        "imageAlt": "Angle au centre et angle inscrit sur un même arc",
         "options": [
           "160°",
           "40°",
@@ -2529,6 +2623,8 @@ const PHRASES_STEPS_DATA = [
         "type": "qcm",
         "natureId": "angles_cercle",
         "prompt": "Deux angles inscrits interceptent le même arc. Leurs mesures sont...",
+        "image": "angle-centre-inscrit.svg",
+        "imageAlt": "Angle au centre et angle inscrit sur un même arc",
         "options": [
           "Égales",
           "L'une le double de l'autre",
@@ -2544,6 +2640,8 @@ const PHRASES_STEPS_DATA = [
         "type": "clickword",
         "natureId": "angles_cercle",
         "prompt": "Clique sur le sommet d'un angle inscrit :",
+        "image": "angle-centre-inscrit.svg",
+        "imageAlt": "Angle au centre et angle inscrit sur un même arc",
         "tokens": [
           "Le centre du cercle",
           "Un point du cercle",
@@ -2675,6 +2773,10 @@ const PHRASES_EXAM_BANK_L2 = [
   {
     "natureId": "parallelogramme",
     "sentence": "ABCD est un parallélogramme, Â = 75°.",
+    "image": "parallelogramme.svg",
+    "imageAlt": "Parallélogramme ABCD et ses diagonales",
+    "image": "parallelogramme.svg",
+    "imageAlt": "Parallélogramme ABCD et ses diagonales",
     "target": "parallélogramme",
     "prompt": "Combien vaut Ĉ, opposé à Â ?",
     "options": [
@@ -2845,6 +2947,8 @@ const PHRASES_EXAM_BANK_L2 = [
   {
     "natureId": "angles_cercle",
     "sentence": "Angle au centre de 100°, angle inscrit sur le même arc.",
+    "image": "angle-centre-inscrit.svg",
+    "imageAlt": "Angle au centre et angle inscrit sur un même arc",
     "target": "Angle au centre",
     "prompt": "L'angle inscrit mesure...",
     "options": [
@@ -2862,6 +2966,8 @@ const PHRASES_EXAM_BANK_L2 = [
   {
     "natureId": "angles_cercle",
     "sentence": "Angle inscrit de 35°, angle au centre sur le même arc.",
+    "image": "angle-centre-inscrit.svg",
+    "imageAlt": "Angle au centre et angle inscrit sur un même arc",
     "target": "Angle inscrit",
     "prompt": "L'angle au centre mesure...",
     "options": [
@@ -2896,6 +3002,8 @@ const PHRASES_EXAM_BANK_L2 = [
   {
     "natureId": "parallelogramme",
     "sentence": "ABCD parallélogramme, AB = 9 cm, AD = 5 cm.",
+    "image": "parallelogramme.svg",
+    "imageAlt": "Parallélogramme ABCD et ses diagonales",
     "target": "parallélogramme",
     "prompt": "Combien vaut BC ?",
     "options": [
@@ -2913,6 +3021,8 @@ const PHRASES_EXAM_BANK_L2 = [
   {
     "natureId": "losange",
     "sentence": "Losange ABCD, angle BAC = 35°, diagonales en O.",
+    "image": "losange.svg",
+    "imageAlt": "Losange ABCD et ses diagonales",
     "target": "Losange",
     "prompt": "L'angle ABO mesure...",
     "options": [
@@ -2967,6 +3077,8 @@ const PHRASES_EXAM_BANK_L2_S2 = [
   {
     "natureId": "losange",
     "sentence": "Losange ABCD, BAC = 35°.",
+    "image": "losange.svg",
+    "imageAlt": "Losange ABCD et ses diagonales",
     "target": "Losange",
     "prompt": "L'angle BAD mesure...",
     "options": [
@@ -3171,6 +3283,8 @@ const PHRASES_EXAM_BANK_L2_S2 = [
   {
     "natureId": "parallelogramme",
     "sentence": "ABCD parallélogramme, diagonales de milieu O, OA = 4 cm.",
+    "image": "parallelogramme.svg",
+    "imageAlt": "Parallélogramme ABCD et ses diagonales",
     "target": "parallélogramme",
     "prompt": "Combien vaut AC ?",
     "options": [
@@ -3205,6 +3319,8 @@ const PHRASES_EXAM_BANK_L2_S2 = [
   {
     "natureId": "angles_cercle",
     "sentence": "Angle inscrit interceptant un demi-cercle, angle au centre plat de 180°.",
+    "image": "angle-centre-inscrit.svg",
+    "imageAlt": "Angle au centre et angle inscrit sur un même arc",
     "target": "demi-cercle",
     "prompt": "L'angle inscrit mesure...",
     "options": [
@@ -3298,6 +3414,20 @@ function shuffleCard(card) {
     return { ...card, options: order.map((i) => card.options[i]), correctIndex: order.indexOf(card.correctIndex) };
   }
   return card;
+}
+
+function QuestionImage({ image, imageAlt }) {
+  if (!image) return null;
+  return (
+    <div className="flex justify-center">
+      <img
+        src={`${import.meta.env.BASE_URL}images/${image}`}
+        alt={imageAlt || ''}
+        loading="lazy"
+        className="max-w-full max-h-72 sm:max-h-80 w-auto rounded-2xl border border-[#E7E5E0] object-contain"
+      />
+    </div>
+  );
 }
 
 function renderHighlighted(sentence, target) {
@@ -5217,6 +5347,8 @@ function StepPlayer({ step, totalSteps, allSteps, onClose, onComplete, onRecordR
                 {card.tag}
               </span>
               <h2 className="text-2xl font-bold text-[#1C1917]">{card.title}</h2>
+              <QuestionImage image={card.image} imageAlt={card.imageAlt} />
+              <QuestionImage image={card.image2} imageAlt={card.imageAlt2} />
               <p className="text-sm sm:text-base text-stone-700 whitespace-pre-line leading-relaxed">
                 {card.body}
               </p>
@@ -5343,6 +5475,7 @@ function StepPlayer({ step, totalSteps, allSteps, onClose, onComplete, onRecordR
               )}
 
               <div className="bg-white rounded-3xl border border-[#E7E5E0] p-5 sm:p-8 space-y-5 shadow-xs">
+                <QuestionImage image={card.image} imageAlt={card.imageAlt} />
                 <div className="text-xl sm:text-2xl font-medium text-[#1C1917] text-center py-2 leading-relaxed">
                   {card.sentence}
                 </div>
@@ -5455,6 +5588,7 @@ function StepPlayer({ step, totalSteps, allSteps, onClose, onComplete, onRecordR
               )}
 
               <div className="bg-white rounded-3xl border border-[#E7E5E0] p-5 sm:p-8 space-y-5 sm:space-y-6 shadow-xs">
+                <QuestionImage image={card.image} imageAlt={card.imageAlt} />
                 {card.type === 'duel' && (
                   <div className="space-y-3">
                     <div className="text-xs font-semibold uppercase tracking-wider text-indigo-600 text-center">
@@ -5623,6 +5757,7 @@ function SheetsView({ topic }) {
 
               {isOpen && (
                 <div className="px-5 pb-5 pt-2 border-t border-[#E7E5E0]/70 space-y-2.5">
+                  <QuestionImage image={sheet.image} imageAlt={sheet.imageAlt} />
                   {sheet.items.map((item, idx) => {
                     const rowKey = `${sheet.id}_${idx}`;
                     const isHidden = hideMode && !revealed[rowKey];
@@ -6192,6 +6327,7 @@ function ExamPlayer({
                   </span>
                 </div>
               )}
+              <QuestionImage image={q.image} imageAlt={q.imageAlt} />
               <div className="text-xl sm:text-2xl font-medium text-[#1C1917] text-center py-3 leading-relaxed">
                 {renderHighlighted(q.sentence, q.target)}
               </div>
