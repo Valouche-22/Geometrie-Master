@@ -4317,7 +4317,7 @@ const EVAL_CATALOG = [
   {
     id: 'phrases',
     title: 'Quadrilatères et angles',
-    subtitle: 'Graphèmes, phonogrammes, morphogrammes, logogrammes et erreurs.',
+    subtitle: 'Parallélogramme, losange, rectangle, carré, trapèze et angles.',
   },
   {
     id: 'general',
@@ -4732,8 +4732,8 @@ export default function App() {
                     </h1>
                     <p className="text-xs sm:text-sm text-stone-500 mt-1">
                       {topic === 'natures'
-                        ? '5 mots variables, 5 mots invariables, exercices sur ardoise et pièges classiques.'
-                        : 'Les 3 types obligatoires, les 4 couples de formes opposées et la forme emphatique.'}
+                        ? 'Rappels : droites remarquables, centres, triangles particuliers.'
+                        : 'Quadrilatères, propriétés des diagonales, angles au centre et inscrits.'}
                     </p>
                   </div>
                   <div className="flex items-center justify-between text-sm text-stone-500">
@@ -6605,7 +6605,7 @@ QUESTION: La consigne courte
 PHRASE: La phrase complète avec le mot cible entouré de ==mot== si pertinent (facultatif si question pure de cours ou portant sur toute la phrase)
 OPTIONS: Choix 1 | Choix 2 | Choix 3 | Choix 4
 REPONSE: 0
-NATURE: Nom de la notion travaillée (ex: Pronom, Type impératif, Forme emphatique...)
+NATURE: Nom de la notion travaillée (ex: Médiatrice, Losange, Angle inscrit...)
 EXPLICATION: Explication claire et rigoureuse + test infaillible pour retenir
 [[/QCM]]
 (REPONSE est l'index 0, 1, 2 ou 3 de la bonne réponse dans OPTIONS. Vérifie toujours que REPONSE correspond exactement au bon choix !)`;
