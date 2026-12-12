@@ -1,9 +1,0 @@
-@import "tailwindcss";
-
-@layer base {
-  button,
-  [role="button"] {
-    touch-action: manipulation;
-    -webkit-tap-highlight-color: transparent;
-  }
-}
