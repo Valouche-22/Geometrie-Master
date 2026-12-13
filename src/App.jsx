@@ -62,6 +62,8 @@ import {
 // ============================================================================
 // GéoMaître — données : rappels triangles / quadrilatères et angles
 // ============================================================================
+// GéoMaître — données : rappels triangles / quadrilatères et angles
+// ============================================================================
 
 const NATURES_SHEETS = [
   {
@@ -381,7 +383,7 @@ const STEPS_DATA = [
         "imageAlt2": "Droite, segment et demi-droite passant par A et B",
         "image": "mediatrice.svg",
         "imageAlt": "Médiatrice du segment AB",
-        "body": "• NOTATIONS : (AB) la droite, infinie ; [AB] le segment, limité par A et B ; [AB) la demi-droite d'extrémité A ; AB la distance, une mesure.\n• PERPENDICULAIRES : elles se coupent en formant un angle droit (90°). PARALLÈLES : aucun point commun, ou confondues ; la distance entre elles est constante.\n• Deux droites perpendiculaires à une même droite sont parallèles entre elles. Si deux droites sont parallèles, toute perpendiculaire à l'une est perpendiculaire à l'autre.\n• MÉDIATRICE de [AB] : droite par le milieu de [AB] et perpendiculaire à [AB]. Tout point de la médiatrice est à égale distance de A et de B.\n• BISSECTRICE d'un angle : droite par le sommet qui partage l'angle en deux angles égaux.\n• Médiatrice et bissectrice se construisent à la règle et au compas.",
+        "body": "Rappel du premier partiel : d'abord bien lire les notations, puis deux droites à ne pas confondre, la médiatrice et la bissectrice.\n\n• (AB) : la droite, infinie des deux côtés.\n• [AB] : le segment, limité par A et B.\n• [AB) : la demi-droite d'extrémité A, qui passe par B.\n• AB : la distance, une mesure (ex. AB = 6 cm).\n\n• PERPENDICULAIRES : elles se coupent en formant un angle droit (90°).\n• PARALLÈLES : aucun point commun, ou confondues.\n  → La distance entre elles est constante.\n• Deux droites perpendiculaires à une même droite sont parallèles entre elles.\n• Si deux droites sont parallèles, toute perpendiculaire à l'une est perpendiculaire à l'autre.\n\n• MÉDIATRICE de [AB] : la droite qui passe par le milieu de [AB]\n  et qui est perpendiculaire à [AB].\n  → Sa propriété : tout point de la médiatrice est à égale distance de A et de B.\n• BISSECTRICE d'un angle : la droite qui passe par le sommet\n  et qui partage l'angle en deux angles égaux (ex. 60° → 30° et 30°).\n• Médiatrice et bissectrice se construisent à la règle et au compas.\n\nÀ retenir : médiatrice = milieu + perpendiculaire ; bissectrice = sommet + deux angles égaux.",
         "tip": "Médiatrice = milieu + perpendiculaire. Bissectrice = sommet + deux angles égaux."
       },
       {
@@ -481,13 +483,13 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "constructions",
         "title": "Exercice sur ardoise — Constructions de base",
-        "prompt": "Écris de mémoire : la définition de la médiatrice, sa propriété, et la définition de la bissectrice.",
+        "prompt": "Sur ton ardoise, écris de mémoire, dans l'ordre : 1) la définition de la médiatrice de [AB] ; 2) sa propriété pour un point situé dessus ; 3) la définition de la bissectrice d'un angle.",
         "checklist": [
-          "Médiatrice de [AB] : par le milieu de [AB], perpendiculaire à [AB]",
-          "Propriété : tout point de la médiatrice est à égale distance de A et de B",
-          "Bissectrice : par le sommet, partage l'angle en deux angles égaux"
-        ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+            "1. Médiatrice de [AB] : par le milieu de [AB], perpendiculaire à [AB]",
+            "2. Propriété : tout point de la médiatrice est à égale distance de A et de B",
+            "3. Bissectrice : par le sommet, partage l'angle en deux angles égaux"
+          ],
+        "tip": "Écris les 3 points dans l'ordre, sans regarder le mémo, puis coche-les un par un."
       }
     ]
   },
@@ -504,7 +506,7 @@ const STEPS_DATA = [
         "imageAlt2": "Hauteurs d'un triangle et orthocentre H",
         "image": "medianes-gravite.svg",
         "imageAlt": "Médianes d'un triangle et centre de gravité G",
-        "body": "• MÉDIANE : du sommet au milieu du côté opposé. Les trois médianes se coupent au CENTRE DE GRAVITÉ, situé sur chaque médiane aux 2/3 depuis le sommet.\n• HAUTEUR : du sommet, perpendiculaire au côté opposé. Les trois hauteurs se coupent à l'ORTHOCENTRE. Deux hauteurs suffisent pour le trouver ; la droite du troisième sommet à l'orthocentre est la troisième hauteur.\n• MÉDIATRICES des trois côtés : elles se coupent au CENTRE DU CERCLE CIRCONSCRIT, à égale distance des trois sommets.\n• BISSECTRICES des trois angles : elles se coupent au CENTRE DU CERCLE INSCRIT.",
+        "body": "Rappel du premier partiel : quatre droites remarquables dans un triangle, et quatre centres à ne pas mélanger.\n\n• MÉDIANE : du sommet au milieu du côté opposé.\n  → Les trois médianes se coupent au CENTRE DE GRAVITÉ.\n  → Il est situé sur chaque médiane aux 2/3 depuis le sommet\n    (ex. médiane de 9 cm → 6 cm depuis le sommet).\n\n• HAUTEUR : du sommet, perpendiculaire au côté opposé.\n  → Les trois hauteurs se coupent à l'ORTHOCENTRE.\n  → Deux hauteurs suffisent pour le trouver :\n    la droite du troisième sommet à l'orthocentre est la troisième hauteur.\n\n• MÉDIATRICES des trois côtés :\n  → Elles se coupent au CENTRE DU CERCLE CIRCONSCRIT.\n  → Ce centre est à égale distance des trois sommets.\n\n• BISSECTRICES des trois angles :\n  → Elles se coupent au CENTRE DU CERCLE INSCRIT.\n\nÀ retenir : médianes → gravité ; hauteurs → orthocentre ; médiatrices → circonscrit ; bissectrices → inscrit.",
         "tip": "Médianes → gravité. Hauteurs → orthocentre. Médiatrices → circonscrit. Bissectrices → inscrit."
       },
       {
@@ -626,14 +628,14 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "droites_remarquables",
         "title": "Exercice sur ardoise — Les quatre centres",
-        "prompt": "Écris de mémoire les quatre droites remarquables et le centre que chacune donne.",
+        "prompt": "Sur ton ardoise, écris de mémoire, dans l'ordre, le centre que donne chaque droite : 1) les médianes ; 2) les hauteurs ; 3) les médiatrices ; 4) les bissectrices.",
         "checklist": [
-          "Médianes → centre de gravité (aux 2/3 depuis le sommet)",
-          "Hauteurs → orthocentre",
-          "Médiatrices → centre du cercle circonscrit",
-          "Bissectrices → centre du cercle inscrit"
-        ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+            "1. Médianes → centre de gravité (aux 2/3 depuis le sommet)",
+            "2. Hauteurs → orthocentre",
+            "3. Médiatrices → centre du cercle circonscrit",
+            "4. Bissectrices → centre du cercle inscrit"
+          ],
+        "tip": "Une ligne par droite, dans l'ordre de la consigne : 4 lignes, 4 centres."
       }
     ]
   },
@@ -650,7 +652,7 @@ const STEPS_DATA = [
         "imageAlt2": "Triangle équilatéral ABC",
         "image": "triangle-isocele.svg",
         "imageAlt": "Triangle ABC isocèle en A",
-        "body": "• ISOCÈLE EN A : AB = AC, sommet principal A, base [BC]. Les angles à la base sont égaux : B̂ = Ĉ, et réciproquement.\n• Dans un triangle isocèle en A, la hauteur issue de A, la médiane issue de A, la bissectrice de Â et la médiatrice de [BC] sont CONFONDUES : c'est l'axe de symétrie. Réciproquement, si deux de ces droites sont confondues, le triangle est isocèle en A.\n• ÉQUILATÉRAL : trois côtés de même longueur, trois angles de 60°. Toutes les droites remarquables sont confondues, et les quatre centres aussi. Réciproquement, deux centres confondus suffisent pour conclure équilatéral.",
+        "body": "Rappel du premier partiel : dans un triangle isocèle, les côtés égaux donnent des angles égaux et des droites confondues.\n\n• ISOCÈLE EN A : AB = AC.\n  → Sommet principal : A. Base : [BC].\n  → Les angles à la base sont égaux : B̂ = Ĉ (ex. B̂ = 50° → Ĉ = 50°).\n  → Et réciproquement : si B̂ = Ĉ, le triangle est isocèle en A.\n\n• Dans un triangle isocèle en A, quatre droites sont CONFONDUES :\n  la hauteur issue de A, la médiane issue de A,\n  la bissectrice de Â et la médiatrice de [BC].\n  → C'est l'axe de symétrie du triangle.\n  → Réciproquement, si deux de ces droites sont confondues,\n    le triangle est isocèle en A.\n\n• ÉQUILATÉRAL : trois côtés de même longueur.\n  → Trois angles de 60°.\n  → Toutes les droites remarquables sont confondues, et les quatre centres aussi.\n  → Réciproquement, deux centres confondus suffisent pour conclure équilatéral.\n\nÀ retenir : isocèle en A → B̂ = Ĉ et droites confondues ; équilatéral → 60° partout.",
         "tip": "Isocèle en A : B̂ = Ĉ. Équilatéral : 60° partout."
       },
       {
@@ -756,13 +758,13 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "triangles_particuliers",
         "title": "Exercice sur ardoise — Isocèle et équilatéral",
-        "prompt": "Écris de mémoire : ce que donne un triangle isocèle en A (côtés, angles, droites), et les angles d'un équilatéral.",
+        "prompt": "Sur ton ardoise, écris de mémoire, dans l'ordre : 1) pour un triangle isocèle en A, les côtés égaux et les angles égaux ; 2) les quatre droites confondues dans ce triangle ; 3) pour un triangle équilatéral, les côtés, la mesure de chaque angle et ses centres.",
         "checklist": [
-          "Isocèle en A : AB = AC et B̂ = Ĉ",
-          "Hauteur, médiane, bissectrice de Â, médiatrice de [BC] confondues",
-          "Équilatéral : 3 côtés égaux, 3 angles de 60°, 4 centres confondus"
-        ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+            "1. Isocèle en A : AB = AC et B̂ = Ĉ",
+            "2. Hauteur et médiane issues de A, bissectrice de Â, médiatrice de [BC] : confondues",
+            "3. Équilatéral : 3 côtés égaux, 3 angles de 60°, 4 centres confondus"
+          ],
+        "tip": "Trois points seulement : d'abord l'isocèle, ensuite l'équilatéral."
       }
     ]
   },
@@ -779,7 +781,7 @@ const STEPS_DATA = [
         "imageAlt2": "Les trois angles d'un triangle",
         "image": "triangle-rectangle.svg",
         "imageAlt": "Triangle rectangle et milieu de l'hypoténuse",
-        "body": "• RECTANGLE EN A : Â = 90°, l'HYPOTÉNUSE est le côté opposé à A, donc [BC]. Le triangle est rectangle si et seulement si le centre du cercle circonscrit est le milieu de l'hypoténuse.\n• Pythagore : BC² = AB² + AC².\n• SOMME DES ANGLES : toujours 180° dans un triangle. Angle manquant = 180° moins les deux autres.\n• INÉGALITÉ TRIANGULAIRE : AC ≤ AB + BC. Un triangle est constructible seulement si chaque côté est strictement inférieur à la somme des deux autres. Égalité : les points sont alignés, pas de vrai triangle.",
+        "body": "Rappel du premier partiel : trois réflexes sur les triangles — l'hypoténuse, les 180°, et quand un triangle est constructible.\n\n• RECTANGLE EN A : Â = 90°.\n  → L'HYPOTÉNUSE est le côté opposé à A, donc [BC].\n  → Le triangle est rectangle si et seulement si\n    le centre du cercle circonscrit est le milieu de l'hypoténuse.\n• Pythagore : BC² = AB² + AC².\n  (ex. AB = 3 cm et AC = 4 cm → BC² = 9 + 16 = 25, donc BC = 5 cm)\n\n• SOMME DES ANGLES : toujours 180° dans un triangle.\n  → Angle manquant = 180° moins les deux autres.\n  (ex. 58° et 39° → 180° − 58° − 39° = 83°)\n\n• INÉGALITÉ TRIANGULAIRE : AC ≤ AB + BC.\n  → Un triangle est constructible seulement si chaque côté\n    est strictement inférieur à la somme des deux autres.\n  → En cas d'égalité : les points sont alignés, pas de vrai triangle.\n  (ex. 2 cm, 3 cm, 10 cm : impossible, car 10 > 2 + 3)\n\nÀ retenir : rectangle en A → hypoténuse [BC] ; somme des angles → 180° ; constructible → chaque côté < somme des deux autres.",
         "tip": "Rectangle en A : hypoténuse [BC]. Somme : 180°. Constructible : chaque côté < somme des deux autres."
       },
       {
@@ -909,14 +911,14 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "somme_inegalite",
         "title": "Exercice sur ardoise — Rectangle et constructible",
-        "prompt": "Écris de mémoire : la définition de l'hypoténuse, le centre du cercle circonscrit d'un triangle rectangle, la somme des angles et la condition de constructibilité.",
+        "prompt": "Sur ton ardoise, écris de mémoire, dans l'ordre : 1) ce qu'est l'hypoténuse d'un triangle rectangle en A ; 2) où est le centre de son cercle circonscrit ; 3) la somme des angles d'un triangle ; 4) la condition pour qu'un triangle soit constructible.",
         "checklist": [
-          "Hypoténuse : côté opposé à l'angle droit",
-          "Centre du cercle circonscrit : milieu de l'hypoténuse",
-          "Somme des angles d'un triangle : 180°",
-          "Constructible : chaque côté < somme des deux autres"
-        ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+            "1. Hypoténuse : côté opposé à l'angle droit (en A, c'est [BC])",
+            "2. Centre du cercle circonscrit : milieu de l'hypoténuse",
+            "3. Somme des angles d'un triangle : 180°",
+            "4. Constructible : chaque côté < somme des deux autres"
+          ],
+        "tip": "Quatre points courts, dans l'ordre : hypoténuse, centre, 180°, constructible."
       }
     ]
   }
@@ -1872,7 +1874,7 @@ const PHRASES_STEPS_DATA = [
         "title": "Les polygones",
         "image": "polygone-diagonales.svg",
         "imageAlt": "Pentagone ABCDE et ses diagonales",
-        "body": "• POLYGONE : surface délimitée par une ligne brisée fermée. Les segments sont les CÔTÉS, leurs extrémités communes les SOMMETS. Autant de côtés que d'angles.\n• DIAGONALE : segment reliant deux sommets NON consécutifs.\n• SOMME DES ANGLES : (n − 2) × 180° pour n côtés. Triangle : 180°. Quadrilatère : 360°. Pentagone : 540°.\n• RÉGULIER : convexe, inscriptible dans un cercle, tous les côtés de même longueur. Exemples : carré, hexagone régulier, triangle équilatéral.\n• CONVEXE : le polygone est d'un même côté de toutes les droites supports de ses côtés. Sinon, il est CONCAVE.\n• Noms : 5 pentagone, 6 hexagone, 7 heptagone, 8 octogone, 9 nonagone, 10 décagone, 12 dodécagone.",
+        "body": "Nouveau parcours, les quadrilatères et les angles : on commence par les polygones en général, avant les quadrilatères particuliers.\n\n• POLYGONE : surface délimitée par une ligne brisée fermée.\n  → Les segments sont les CÔTÉS.\n  → Leurs extrémités communes sont les SOMMETS.\n  → Autant de côtés que d'angles.\n• DIAGONALE : segment reliant deux sommets NON consécutifs.\n  (ex. dans le pentagone ABCDE, [AC] est une diagonale, [AB] est un côté)\n\n• SOMME DES ANGLES : (n − 2) × 180° pour n côtés.\n  → Triangle : 180°.\n  → Quadrilatère : 360°.\n  → Pentagone : 540°.\n\n• RÉGULIER : convexe, inscriptible dans un cercle,\n  et tous les côtés de même longueur.\n  Exemples : carré, hexagone régulier, triangle équilatéral.\n• CONVEXE : le polygone est d'un même côté\n  de toutes les droites supports de ses côtés.\n  → Sinon, il est CONCAVE.\n\n• Noms : 5 pentagone, 6 hexagone, 7 heptagone, 8 octogone,\n  9 nonagone, 10 décagone, 12 dodécagone.\n\nÀ retenir : somme des angles = (n − 2) × 180° ; pour un quadrilatère, 360°.",
         "tip": "Somme des angles : (n − 2) × 180°. Quadrilatère : 360°."
       },
       {
@@ -1974,13 +1976,13 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "polygones",
         "title": "Exercice sur ardoise — Polygones",
-        "prompt": "Écris de mémoire : la somme des angles d'un triangle, d'un quadrilatère et d'un pentagone, et la définition d'une diagonale.",
+        "prompt": "Sur ton ardoise, écris de mémoire, dans l'ordre : 1) la formule de la somme des angles d'un polygone à n côtés ; 2) cette somme pour un triangle, un quadrilatère, puis un pentagone ; 3) la définition d'une diagonale.",
         "checklist": [
-          "Triangle : 180°, quadrilatère : 360°, pentagone : 540°",
-          "Formule : (n − 2) × 180°",
-          "Diagonale : segment reliant deux sommets non consécutifs"
-        ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+            "1. Formule : (n − 2) × 180°",
+            "2. Triangle : 180° ; quadrilatère : 360° ; pentagone : 540°",
+            "3. Diagonale : segment reliant deux sommets non consécutifs"
+          ],
+        "tip": "Commence par la formule, puis les trois valeurs : 180°, 360°, 540°."
       }
     ]
   },
@@ -1995,7 +1997,7 @@ const PHRASES_STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 2",
         "title": "Le parallélogramme",
-        "body": "• DÉFINITION : quadrilatère dont les côtés sont PARALLÈLES DEUX À DEUX : (AB) // (CD) et (BC) // (AD). Une seule paire de côtés parallèles ne suffit pas, ce serait un trapèze.\n• Côtés opposés de même longueur : AB = CD et BC = AD.\n• DIAGONALES : elles se coupent EN LEUR MILIEU. Réciproquement, si les diagonales d'un quadrilatère ont le même milieu, c'est un parallélogramme.\n• Angles opposés égaux, angles consécutifs SUPPLÉMENTAIRES : Â + B̂ = 180°.",
+        "body": "Nouveau : le parallélogramme, la figure de base des quadrilatères particuliers qui suivent.\n\n• DÉFINITION : quadrilatère dont les côtés sont PARALLÈLES DEUX À DEUX.\n  → (AB) // (CD) et (BC) // (AD).\n  → Une seule paire de côtés parallèles ne suffit pas :\n    ce serait un trapèze.\n\n• Côtés opposés de même longueur : AB = CD et BC = AD.\n  (ex. AB = 7 cm → CD = 7 cm)\n\n• DIAGONALES : elles se coupent EN LEUR MILIEU.\n  → Réciproquement, si les diagonales d'un quadrilatère\n    ont le même milieu, c'est un parallélogramme.\n\n• Angles opposés égaux.\n• Angles consécutifs SUPPLÉMENTAIRES : Â + B̂ = 180°.\n  (ex. Â = 110° → B̂ = 70°)\n\nÀ retenir : parallélogramme = côtés parallèles deux à deux, diagonales de même milieu.",
         "tip": "Parallélogramme : côtés // deux à deux, diagonales de même milieu."
       },
       {
@@ -2129,13 +2131,13 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "parallelogramme",
         "title": "Exercice sur ardoise — Parallélogramme",
-        "prompt": "Écris de mémoire : la définition du parallélogramme, la propriété de ses diagonales et celle de ses angles consécutifs.",
+        "prompt": "Sur ton ardoise, écris de mémoire, dans l'ordre : 1) la définition du parallélogramme et ses côtés opposés ; 2) la propriété de ses diagonales ; 3) ses angles opposés et ses angles consécutifs.",
         "checklist": [
-          "Côtés parallèles deux à deux",
-          "Diagonales qui se coupent en leur milieu, côtés opposés égaux",
-          "Angles opposés égaux, consécutifs supplémentaires (somme 180°)"
-        ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+            "1. Côtés parallèles deux à deux ; côtés opposés de même longueur",
+            "2. Diagonales qui se coupent en leur milieu",
+            "3. Angles opposés égaux ; angles consécutifs supplémentaires (somme 180°)"
+          ],
+        "tip": "Trois points : côtés, diagonales, angles. Dans cet ordre."
       }
     ]
   },
@@ -2150,7 +2152,7 @@ const PHRASES_STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 3",
         "title": "Le losange",
-        "body": "• DÉFINITION : parallélogramme ayant deux côtés ADJACENTS de même longueur. Ses QUATRE côtés ont donc la même longueur.\n• DIAGONALES : elles se coupent en leur milieu ET sont PERPENDICULAIRES.\n• RECONNAÎTRE : diagonales de même milieu et perpendiculaires → losange. Quatre côtés de même longueur → losange.\n• Pièges : diagonales perpendiculaires SEULES, pas forcément un losange. Deux côtés consécutifs égaux, pas suffisant non plus. Diagonales de même milieu seules : parallélogramme, pas forcément losange.",
+        "body": "Nouveau : le losange, un parallélogramme particulier dont les quatre côtés sont égaux.\n\n• DÉFINITION : parallélogramme ayant deux côtés ADJACENTS\n  de même longueur.\n  → Ses QUATRE côtés ont donc la même longueur.\n\n• DIAGONALES : elles se coupent en leur milieu\n  ET elles sont PERPENDICULAIRES.\n  (au croisement, l'angle vaut 90°)\n\n• RECONNAÎTRE un losange, deux façons :\n  → Diagonales de même milieu et perpendiculaires → losange.\n  → Quatre côtés de même longueur → losange.\n\n• Pièges, ce qui ne suffit pas :\n  → Diagonales perpendiculaires SEULES : pas forcément un losange.\n  → Deux côtés consécutifs égaux : pas suffisant non plus.\n  → Diagonales de même milieu seules : parallélogramme, pas forcément losange.\n\nÀ retenir : losange = 4 côtés égaux ; diagonales perpendiculaires ET de même milieu, les deux ensemble.",
         "tip": "Losange : 4 côtés égaux, diagonales ⊥ de même milieu."
       },
       {
@@ -2282,13 +2284,13 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "losange",
         "title": "Exercice sur ardoise — Losange",
-        "prompt": "Écris de mémoire : la définition du losange, ses diagonales, et deux critères pour le reconnaître.",
+        "prompt": "Sur ton ardoise, écris de mémoire, dans l'ordre : 1) la définition du losange et ce qu'elle donne pour ses quatre côtés ; 2) la propriété de ses diagonales ; 3) deux critères qui suffisent pour reconnaître un losange.",
         "checklist": [
-          "Parallélogramme à deux côtés adjacents égaux : 4 côtés égaux",
-          "Diagonales : même milieu et perpendiculaires",
-          "Critères : 4 côtés égaux, ou diagonales de même milieu et ⊥"
-        ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+            "1. Parallélogramme à deux côtés adjacents égaux : 4 côtés égaux",
+            "2. Diagonales : même milieu et perpendiculaires",
+            "3. Critères : 4 côtés égaux, ou diagonales de même milieu et ⊥"
+          ],
+        "tip": "Attention au point 3 : il faut deux critères qui suffisent, pas un piège."
       }
     ]
   },
@@ -2305,7 +2307,7 @@ const PHRASES_STEPS_DATA = [
         "imageAlt2": "Trapèze ABCD",
         "image": "rectangle.svg",
         "imageAlt": "Rectangle ABCD et ses diagonales",
-        "body": "• RECTANGLE : parallélogramme ayant un angle droit ; il a quatre angles droits. Diagonales de même milieu ET de même longueur. Un rectangle est un parallélogramme particulier.\n• RECONNAÎTRE : un PARALLÉLOGRAMME à diagonales égales est un rectangle. Mais des diagonales égales seules ne suffisent pas : le TRAPÈZE ISOCÈLE a des diagonales égales sans être un rectangle.\n• CARRÉ : à la fois rectangle et losange. Diagonales de même milieu, perpendiculaires et de même longueur. Un rectangle à deux côtés consécutifs égaux est un carré.\n• TRAPÈZE : quadrilatère convexe ayant deux côtés parallèles, la grande base et la petite base. Aucune propriété générale des diagonales.",
+        "body": "Nouveau : rectangle, carré et trapèze — ce sont surtout leurs diagonales qui les distinguent.\n\n• RECTANGLE : parallélogramme ayant un angle droit.\n  → Il a donc quatre angles droits.\n  → C'est un parallélogramme particulier.\n  → Diagonales de même milieu ET de même longueur.\n• RECONNAÎTRE : un PARALLÉLOGRAMME à diagonales égales est un rectangle.\n  → Piège : des diagonales égales seules ne suffisent pas.\n    Le TRAPÈZE ISOCÈLE a des diagonales égales sans être un rectangle.\n\n• CARRÉ : à la fois rectangle et losange.\n  → Diagonales de même milieu, perpendiculaires et de même longueur.\n  → Un rectangle à deux côtés consécutifs égaux est un carré.\n\n• TRAPÈZE : quadrilatère convexe ayant deux côtés parallèles.\n  → Ce sont la grande base et la petite base.\n  → Aucune propriété générale des diagonales.\n\nÀ retenir : rectangle → diagonales égales ; carré → rectangle + losange ; trapèze → deux côtés parallèles.",
         "tip": "Rectangle : diagonales égales. Carré : rectangle + losange. Trapèze : deux côtés //."
       },
       {
@@ -2425,14 +2427,14 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "rectangle_carre",
         "title": "Exercice sur ardoise — Rectangle, carré, trapèze",
-        "prompt": "Écris de mémoire : les diagonales du rectangle, du losange et du carré, et le contre-exemple aux diagonales égales.",
+        "prompt": "Sur ton ardoise, écris de mémoire, dans l'ordre : 1) les diagonales du rectangle ; 2) les diagonales du carré ; 3) le contre-exemple qui montre que des diagonales égales ne suffisent pas pour un rectangle ; 4) la définition du trapèze.",
         "checklist": [
-          "Rectangle : même milieu et même longueur",
-          "Losange : même milieu et perpendiculaires",
-          "Carré : même milieu, perpendiculaires et même longueur",
-          "Contre-exemple : le trapèze isocèle a des diagonales égales"
-        ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+            "1. Rectangle : diagonales de même milieu et de même longueur",
+            "2. Carré : diagonales de même milieu, perpendiculaires et de même longueur",
+            "3. Contre-exemple : le trapèze isocèle a des diagonales égales sans être un rectangle",
+            "4. Trapèze : quadrilatère convexe ayant deux côtés parallèles"
+          ],
+        "tip": "Quatre points : rectangle, carré, contre-exemple, trapèze."
       }
     ]
   },
@@ -2447,7 +2449,7 @@ const PHRASES_STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 5",
         "title": "Reconnaître et démontrer",
-        "body": "• Une propriété CARACTÉRISTIQUE permet de reconnaître une figure : elle est à la fois NÉCESSAIRE et SUFFISANTE.\n• Une construction, une observation, une MESURE sur un dessin n'est pas une démonstration. À l'inverse, UN SEUL CONTRE-EXEMPLE suffit à montrer qu'une propriété est fausse.\n• PROGRAMME DE CONSTRUCTION : décrire les objets géométriques à tracer, dans un ordre chronologique, en nommant les points utiles. Ne pas se placer dans le concret de la feuille : pas de « à gauche », « en haut ».\n• REPRODUIRE une figure : analyser ses propriétés (parallèles, perpendiculaires, mesures), construire avec les instruments demandés, laisser les traits de construction, comparer au modèle.",
+        "body": "Nouveau : reconnaître une figure et démontrer — ici, c'est le raisonnement qui compte, pas une figure de plus.\n\n• Une propriété CARACTÉRISTIQUE permet de reconnaître une figure :\n  elle est à la fois NÉCESSAIRE et SUFFISANTE.\n  → Les deux à la fois, pas une seule des deux.\n\n• Une construction, une observation, une MESURE sur un dessin\n  n'est pas une démonstration.\n• À l'inverse, UN SEUL CONTRE-EXEMPLE suffit\n  à montrer qu'une propriété est fausse.\n\n• PROGRAMME DE CONSTRUCTION :\n  → Décrire les objets géométriques à tracer, dans un ordre chronologique.\n  → Nommer les points utiles.\n  → Ne pas se placer dans le concret de la feuille :\n    pas de « à gauche », pas de « en haut ».\n\n• REPRODUIRE une figure :\n  → Analyser ses propriétés (parallèles, perpendiculaires, mesures).\n  → Construire avec les instruments demandés.\n  → Laisser les traits de construction.\n  → Comparer au modèle.\n\nÀ retenir : caractéristique = nécessaire et suffisante ; mesurer n'est pas démontrer ; un contre-exemple suffit à réfuter.",
         "tip": "Caractéristique : nécessaire et suffisante. Mesurer n'est pas démontrer."
       },
       {
@@ -2576,13 +2578,13 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "reconnaitre",
         "title": "Exercice sur ardoise — Démontrer",
-        "prompt": "Écris de mémoire : ce qu'est une propriété caractéristique, ce qui réfute une propriété, et ce qui n'est pas une démonstration.",
+        "prompt": "Sur ton ardoise, écris de mémoire, dans l'ordre : 1) ce qu'est une propriété caractéristique ; 2) ce qui suffit pour montrer qu'une propriété est fausse ; 3) ce qui n'est pas une démonstration.",
         "checklist": [
-          "Caractéristique : nécessaire et suffisante",
-          "Un seul contre-exemple suffit à réfuter",
-          "Construction, observation, mesure : pas une démonstration"
-        ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+            "1. Caractéristique : nécessaire et suffisante",
+            "2. Un seul contre-exemple suffit à réfuter",
+            "3. Construction, observation, mesure : pas une démonstration"
+          ],
+        "tip": "Trois idées courtes, une par point de la consigne."
       }
     ]
   },
@@ -2599,7 +2601,7 @@ const PHRASES_STEPS_DATA = [
         "imageAlt2": "Tangente à un cercle en A",
         "image": "angle-centre-inscrit.svg",
         "imageAlt": "Angle au centre et angle inscrit sur un même arc",
-        "body": "• ANGLE : mesure de l'écartement, de l'ouverture du secteur, en degrés. Saillant : moins de 180°. Rentrant : plus de 180°.\n• ANGLE AU CENTRE : sommet au centre O du cercle. Ses côtés coupent le cercle en deux points, qui déterminent un petit arc et un grand arc.\n• ANGLE INSCRIT : sommet SUR le cercle, côtés coupant le cercle en deux points. L'arc intercepté est à l'intérieur de l'angle.\n• THÉORÈME : un angle au centre mesure le DOUBLE d'un angle inscrit interceptant le même arc. Tous les angles inscrits interceptant le même arc ont la même mesure.\n• TANGENTE : perpendiculaire au rayon au point de contact.",
+        "body": "Nouveau, les angles : sur un même arc, l'angle au centre vaut le double de l'angle inscrit.\n\n• ANGLE : mesure de l'écartement, de l'ouverture du secteur, en degrés.\n  → Saillant : moins de 180°.\n  → Rentrant : plus de 180°.\n\n• ANGLE AU CENTRE : sommet au centre O du cercle.\n  → Ses côtés coupent le cercle en deux points,\n    qui déterminent un petit arc et un grand arc.\n• ANGLE INSCRIT : sommet SUR le cercle,\n  côtés coupant le cercle en deux points.\n  → L'arc intercepté est à l'intérieur de l'angle.\n\n• THÉORÈME : un angle au centre mesure le DOUBLE\n  d'un angle inscrit interceptant le même arc.\n  (ex. angle au centre de 80° → angle inscrit de 40°)\n• Tous les angles inscrits interceptant le même arc\n  ont la même mesure.\n\n• TANGENTE : perpendiculaire au rayon au point de contact.\n\nÀ retenir : angle au centre = double de l'angle inscrit sur le même arc ; tangente ⊥ rayon.",
         "tip": "Centre = double de l'inscrit. Tangente ⊥ rayon."
       },
       {
@@ -2705,14 +2707,14 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "angles_cercle",
         "title": "Exercice sur ardoise — Angles et cercle, bilan",
-        "prompt": "Écris de mémoire : le théorème de l'angle au centre, les angles inscrits sur un même arc, la tangente, et les diagonales des quatre quadrilatères particuliers.",
+        "prompt": "Sur ton ardoise, écris de mémoire, dans l'ordre : 1) le théorème de l'angle au centre et de l'angle inscrit sur le même arc ; 2) ce que valent deux angles inscrits sur le même arc ; 3) la propriété de la tangente au cercle ; 4) la différence entre angle saillant et angle rentrant.",
         "checklist": [
-          "Angle au centre = double de l'inscrit sur le même arc",
-          "Angles inscrits sur le même arc : égaux",
-          "Tangente perpendiculaire au rayon au point de contact",
-          "Parallélogramme : même milieu. Losange : + ⊥. Rectangle : + égales. Carré : les trois"
-        ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+            "1. Angle au centre = double de l'angle inscrit sur le même arc",
+            "2. Angles inscrits sur le même arc : égaux",
+            "3. Tangente perpendiculaire au rayon au point de contact",
+            "4. Saillant : moins de 180° ; rentrant : plus de 180°"
+          ],
+        "tip": "Quatre points sur les angles de cette étape, dans l'ordre de la consigne."
       }
     ]
   }
@@ -5394,7 +5396,7 @@ function StepPlayer({ step, totalSteps, allSteps, onClose, onComplete, onRecordR
                   )}
                 </div>
 
-                <p className="text-base sm:text-lg font-medium text-[#1C1917] leading-relaxed">{card.prompt}</p>
+                <p className="text-base sm:text-lg font-medium text-[#1C1917] leading-relaxed whitespace-pre-line">{card.prompt}</p>
 
                 {!ardoiseRevealed ? (
                   <button
